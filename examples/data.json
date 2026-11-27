@@ -1,0 +1,20 @@
+{
+    "guests": [
+        {"id": 1, "name": "Иван"}
+    ],
+    "housing": [
+        {"id": 1, "title": "Квартира", "capacity": 3, "price": 2000}
+    ],
+    "bookings": [
+        {
+            "id": 1,
+            "guest_id": 1,
+            "housing_id": 1,
+            "start": "2030-05-10",
+            "end": "2030-05-13",
+            "people": 2,
+            "total": 6000,
+            "cancelled": false
+        }
+    ]
+}

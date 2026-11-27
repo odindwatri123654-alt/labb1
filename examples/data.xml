@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<booking_data>
+    <guests>
+        <guest>
+            <id>1</id>
+            <name>Иван</name>
+        </guest>
+    </guests>
+    <housing>
+        <house>
+            <id>1</id>
+            <title>Квартира</title>
+            <capacity>3</capacity>
+            <price>2000</price>
+        </house>
+    </housing>
+    <bookings>
+        <booking>
+            <id>1</id>
+            <guest_id>1</guest_id>
+            <housing_id>1</housing_id>
+            <start>2030-05-10</start>
+            <end>2030-05-13</end>
+            <people>2</people>
+            <total>6000</total>
+            <cancelled>false</cancelled>
+        </booking>
+    </bookings>
+</booking_data>
